@@ -1,0 +1,34 @@
+{
+    "$schema": "https://opencode.ai/config.json",
+    "default_agent": "plan",
+    "permission": {
+        "bash": {
+            "git *": "deny",
+            "rm *": "deny",
+        },
+        "edit": "ask"
+    },
+    "provider": {
+        "halo": {
+            "npm": "@ai-sdk/openai-compatible",
+            "name": "Halo",
+            "options": {
+                "baseURL": "https://halo.vichogent.be/api"
+            },
+            "models": {
+                "gemma4:31b": {
+                    "name": "gemma4:31b (GPU)"
+                },
+                "qwen3-coder:30b": {
+                    "name": "qwen3-coder:30b (GPU)"
+                },
+                "Qwen/Qwen3.8-27B-FP8": {
+                    "name": "Qwen3.8-27B-FP8 (Sparks)"
+                },
+                "Qwen/Qwen3-Coder-Next-FP8": {
+                    "name": "Qwen3-Coder-Next-FP8 (Sparks)"
+                }
+            }
+        }
+    }
+}
